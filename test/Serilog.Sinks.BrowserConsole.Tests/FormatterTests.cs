@@ -1,4 +1,4 @@
-﻿using Serilog.Events;
+using Serilog.Events;
 using Serilog.Formatting.Display;
 using Serilog.Parsing;
 using Serilog.Sinks.BrowserConsole.Output;
